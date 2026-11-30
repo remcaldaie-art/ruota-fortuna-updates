@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.1",
-  "notes": "Versione 1.7.1: corretto «Gestisci carte / Aggiungi carta» che apriva il gioco invece del caricamento carte; nuovo pulsante «Mazzo / aggiungi carte» nella schermata di gioco (la partita resta salvata)",
+  "versionCode": 10,
+  "versionName": "1.7.2",
+  "notes": "«Gestisci carte» ora mostra solo le tue carte e i pulsanti per caricarle",
   "telefono": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.1/RuotaDellaFortuna-telefono.apk",
-    "sha256": "e360d91bc2db4639b6e32907d031f45f5d88e9cf1691853939c8e71b0cb91442"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.2/RuotaDellaFortuna-telefono.apk",
+    "sha256": "1d724c335db8e3404c629ae27d1fee604502f773a268b63a1e1cdd0b3ae29f22"
   },
   "firetv": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.1/RuotaDellaFortuna-FireTV.apk",
-    "sha256": "257e00b2f9146d0637c304776ff038a73962db9425f2c0dbd2782c4b5d4e96d8"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.2/RuotaDellaFortuna-FireTV.apk",
+    "sha256": "7068f0e7b9f6fc9818e9bc8184d14d77ffda48f787140ec451c87a1fc0be5078"
   }
 }
