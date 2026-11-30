@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Versione 1.6: 43 carte, lettura foto migliorata con più carte insieme, Round Veloce, vocali a 250 €",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Versione 1.7: Annulla ultima mossa, Nuova partita (azzera TOT e Jolly), Riprendi partita dopo un'uscita, conferme per Rivela/Nascondi e tasto Indietro, la TV non mostra più la soluzione in anteprima e resta sempre allineata, avviso se la Fire TV si scollega, OK su Controlla aggiornamenti dalla Fire TV, messaggio Nessuna connessione",
   "telefono": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.6/RuotaDellaFortuna-telefono.apk",
-    "sha256": "fddcd3a3e9118caae50e6644db8e47e036d93fb59c479d30da5f2aa7df6e1f4e"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7/RuotaDellaFortuna-telefono.apk",
+    "sha256": "f8fdabb1d67d8fb10ee69f4751c08b359f5675d3d56068e30ae51f5fb4ef3569"
   },
   "firetv": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.6/RuotaDellaFortuna-FireTV.apk",
-    "sha256": "5800e66d42687734840aaebccbf0e85d9ebee2d3f555cec440df0be31bbc266c"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7/RuotaDellaFortuna-FireTV.apk",
+    "sha256": "7db6fe43f8d2b98ccfa91229d034abdf46c6630c233dc557792497620f15bce6"
   }
 }
