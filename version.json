@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Versione 1.7: Annulla ultima mossa, Nuova partita (azzera TOT e Jolly), Riprendi partita dopo un'uscita, conferme per Rivela/Nascondi e tasto Indietro, la TV non mostra più la soluzione in anteprima e resta sempre allineata, avviso se la Fire TV si scollega, OK su Controlla aggiornamenti dalla Fire TV, messaggio Nessuna connessione",
+  "versionCode": 9,
+  "versionName": "1.7.1",
+  "notes": "Versione 1.7.1: corretto «Gestisci carte / Aggiungi carta» che apriva il gioco invece del caricamento carte; nuovo pulsante «Mazzo / aggiungi carte» nella schermata di gioco (la partita resta salvata)",
   "telefono": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7/RuotaDellaFortuna-telefono.apk",
-    "sha256": "f8fdabb1d67d8fb10ee69f4751c08b359f5675d3d56068e30ae51f5fb4ef3569"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.1/RuotaDellaFortuna-telefono.apk",
+    "sha256": "e360d91bc2db4639b6e32907d031f45f5d88e9cf1691853939c8e71b0cb91442"
   },
   "firetv": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7/RuotaDellaFortuna-FireTV.apk",
-    "sha256": "7db6fe43f8d2b98ccfa91229d034abdf46c6630c233dc557792497620f15bce6"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.1/RuotaDellaFortuna-FireTV.apk",
+    "sha256": "257e00b2f9146d0637c304776ff038a73962db9425f2c0dbd2782c4b5d4e96d8"
   }
 }
