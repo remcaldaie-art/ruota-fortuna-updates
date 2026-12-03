@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.2",
-  "notes": "«Gestisci carte» ora mostra solo le tue carte e i pulsanti per caricarle",
+  "versionCode": 11,
+  "versionName": "1.8",
+  "notes": "Manche finale, timer di risposta, suoni con tasto muto, schermata vincitore in TV, caselle che girano, backup delle carte, guida «Come si gioca», Ricollega la Fire TV e collegamento protetto. Aggiornare telefono e Fire TV insieme.",
   "telefono": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.2/RuotaDellaFortuna-telefono.apk",
-    "sha256": "1d724c335db8e3404c629ae27d1fee604502f773a268b63a1e1cdd0b3ae29f22"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.8/RuotaDellaFortuna-telefono.apk",
+    "sha256": "0587f5023f91dd9e83c5d289b2698861287f916c5399f07e30d860f09e43b028"
   },
   "firetv": {
-    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.7.2/RuotaDellaFortuna-FireTV.apk",
-    "sha256": "7068f0e7b9f6fc9818e9bc8184d14d77ffda48f787140ec451c87a1fc0be5078"
+    "apkUrl": "https://github.com/remcaldaie-art/ruota-fortuna-updates/releases/download/1.8/RuotaDellaFortuna-FireTV.apk",
+    "sha256": "469945f152cc2153e279689ed710c49a5d193f18828c60b7dbd998980b9a282c"
   }
 }
